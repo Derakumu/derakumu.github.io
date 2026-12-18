@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chidera Umeh data portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of a new data analyst with an agricultural extension background. Written in the first person with a short story, what she is learning in Python, three data projects she is building, other roles she has held, and an email contact. Plain white page with serif text and one green accent, like a personal blog.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a personal page, one reading column, thin rules, no cards. */
+:root{
+  --bg:#fcfcfa; --ink:#1b2420; --muted:#5b6761; --line:#dfe3dd; --accent:#0d6b45; --code-bg:#f0f3ee;
+  --head:'Familjen Grotesk','Segoe UI',system-ui,sans-serif;
+  --text:'Source Serif 4',Georgia,'Times New Roman',serif;
+  --mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#101814;--ink:#e6eee8;--muted:#9aaca1;--line:#27382f;--accent:#58c892;--code-bg:#17241d;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#101814;--ink:#e6eee8;--muted:#9aaca1;--line:#27382f;--accent:#58c892;--code-bg:#17241d;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);font-size:19px;line-height:1.7}
+h1,h2{font-family:var(--head);text-wrap:balance;line-height:1.15;margin:0}
+p{margin:0 0 1.1em}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+.col{max-width:700px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{padding:22px 0}
+.bar .col{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline}
+.bar b{font-family:var(--head);font-size:18px;font-weight:700}
+.bar nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-family:var(--head);font-size:16px}
+.bar nav a{color:var(--muted);text-decoration:none}
+.bar nav a:hover{color:var(--accent);text-decoration:underline}
+</style>
+<header class="bar">
+  <div class="col">
+    <b>Chidera Umeh</b>
+    <nav aria-label="Sections">
+      <a href="#story">My story</a>
+      <a href="#learning">Learning</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<style>
+.intro{padding:28px 0 20px}
+.intro .col{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center}
+.intro.nophoto .col{grid-template-columns:1fr}
+.intro h1{font-size:clamp(38px,7vw,60px);font-weight:700;letter-spacing:-.02em;margin-bottom:22px}
+.intro .lead{font-size:21px}
+.intro img{width:210px;height:250px;object-fit:cover;border-radius:4px;display:block}
+.intro .links{font-family:var(--head);font-size:17px;margin:0}
+.intro .links a{margin-right:22px}
+@media (max-width:640px){.intro .col{grid-template-columns:1fr}.intro img{width:160px;height:190px;order:-1}}
+</style>
+<section class="intro" id="top">
+  <div class="col">
+    <div>
+      <h1>Hello, I'm Chidera.</h1>
+      <p class="lead">I studied Agricultural Extension at the University of Nigeria, Nsukka, and I'm training to become a data analyst. I live in Enugu.</p>
+      <p>Before I wrote any code, I was already collecting data. I interviewed farmers, kept animal records and tracked dues for a whole department. Now I'm learning the tools to do much more with it.</p>
+      <p class="links"><a href="#projects">See what I'm building</a><a href="#contact">Get in touch</a></p>
+    </div>
+    <img src="photo.jpg" alt="Chidera Umeh" width="210" height="250" onerror="this.closest('.intro').classList.add('nophoto');this.remove()">
+  </div>
+</section>
+
+<style>
+section.part{padding:44px 0 8px;border-top:1px solid var(--line);margin-top:36px}
+section.part h2{font-size:clamp(26px,4vw,32px);font-weight:700;margin-bottom:18px}
+</style>
+<section class="part" id="story" aria-labelledby="h-story">
+  <div class="col">
+    <h2 id="h-story">Where I'm coming from</h2>
+    <p>In 2025 I spent a year on practical field work at the University of Nigeria, Nsukka, across animal production, crop production and extension outreach. I kept records on the animals' feeding, housing and vaccination. I also worked directly with farmers, and every week I made a demonstration video on landless farming so they could learn the methods and use them.</p>
+    <p>For my final-year project I studied how fluted pumpkin farmers in Udi Local Government Area manage pests. I went to the farmers and interviewed them with a questionnaire, following a structured interview schedule.</p>
+    <p>I was also Financial Secretary of my department in 2025. I collected dues, kept the records and reported the funds to members from first year to final year. That job taught me that people only trust numbers that are accurate and clearly explained.</p>
+    <p>Looking back, a lot of this was data work before I had the word for it. Now I want to do it properly.</p>
+  </div>
+</section>
+
+<style>
+.say{font-size:16.5px;color:var(--muted);margin-top:10px}
+pre{margin:22px 0 0;background:var(--code-bg);border-radius:4px;padding:16px 18px;overflow-x:auto;font-family:var(--mono);font-size:14px;line-height:1.65;color:var(--ink)}
+pre .out{display:block;margin-top:10px;padding-top:10px;border-top:1px solid var(--line);color:var(--muted)}
+code{font-family:var(--mono);font-size:.88em;background:var(--code-bg);padding:1px 5px;border-radius:3px}
+</style>
+<section class="part" id="learning" aria-labelledby="h-learn">
+  <div class="col">
+    <h2 id="h-learn">What I'm learning now</h2>
+    <p>I'm finishing a data analytics course with Tech4Youth, due to end in February 2027. So far that means Python with pandas and NumPy: building Series and DataFrames, picking out values, dealing with missing data and saving results to CSV. I also work in Excel and Google Workspace.</p>
+    <p>Here is one exercise from my notebook.</p>
+    <pre aria-label="Python code example"><span>seriesA = pd.Series([1, 2, 3, 4, 5], index=["a", "b", "c", "d", "e"])
+seriesB = pd.Series([10, 20, -10, -50, 100], index=["z", "y", "a", "c", "e"])
+seriesA.add(seriesB, fill_value=0)</span>
+<span class="out">a    -9.0
+b     2.0
+c   -47.0
+d     4.0
+e   105.0
+y    20.0
+z    10.0</span></pre>
+    <p class="say">The two Series don't share all their labels. Adding them with <code>+</code> leaves gaps, but <code>add()</code> with <code>fill_value=0</code> fills the gaps so no label is lost.</p>
+  </div>
+</section>
+
+<style>
+.plist{list-style:none;margin:0;padding:0;counter-reset:p}
+.plist li{counter-increment:p;padding:18px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:34px 1fr;gap:0 8px}
+.plist li:first-child{border-top:1px solid var(--line)}
+.plist li::before{content:counter(p) ".";font-family:var(--head);font-weight:700;color:var(--accent)}
+.plist h3{font-family:var(--head);font-size:21px;margin:0 0 4px;line-height:1.25}
+.plist p{margin:0;font-size:18px}
+.plist .tool{font-family:var(--head);font-size:15px;color:var(--muted)}
+</style>
+<section class="part" id="projects" aria-labelledby="h-proj">
+  <div class="col">
+    <h2 id="h-proj">Projects I'm building</h2>
+    <p>I'm working on three small projects so you can see how I handle a whole dataset, from the first question to the final write-up. None of them is finished yet, and I'll say so until they are. Any sample or simulated data will be labelled as that.</p>
+    <ol class="plist">
+      <li><div><h3>Staple food prices in Nigeria</h3><p>How have the prices of common staples moved, and when did they jump? I'll use public price data from the World Food Programme.</p><p class="tool">Python</p></div></li>
+      <li><div><h3>Dues, level by level</h3><p>Who has paid and who hasn't, shown on one page. The data will be made-up sample data, shaped like the records I kept as Financial Secretary.</p><p class="tool">Excel</p></div></li>
+      <li><div><h3>Pest management survey</h3><p>A simulated survey built on the questions I asked in Udi, so I can practise cleaning messy responses and reporting what they say.</p><p class="tool">Python</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="part" aria-labelledby="h-more">
+  <div class="col">
+    <h2 id="h-more">Beyond class</h2>
+    <p><b>Lodge President</b>, James Ugwu Lodge, Nsukka, 2024 to 2026. I led and represented the residents, settled disputes and organised meetings.</p>
+    <p><b>Member, Faculty House of Representatives</b>, 2025/2026. I represented the Department of Agricultural Extension in faculty decisions.</p>
+    <p><b>Vice President, Freshers</b>, Nigerian Federation of Catholic Students, St. Peter's Chaplaincy, 2023. I guided new students, invited speakers and organised free tutorials.</p>
+  </div>
+</section>
+
+<style>
+.mail{font-family:var(--head);font-size:clamp(20px,4.6vw,28px);font-weight:700;word-break:break-all}
+footer{padding:20px 0 56px;color:var(--muted);font-size:15px}
+</style>
+<section class="part" id="contact" aria-labelledby="h-contact">
+  <div class="col">
+    <h2 id="h-contact">Get in touch</h2>
+    <p>I'm looking for an entry-level data analyst role. Email is the best way to reach me.</p>
+    <p><a class="mail" href="mailto:umehchidereaku2021@gmail.com">umehchidereaku2021@gmail.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="col">Chidera Maryann Umeh, Enugu, Nigeria</div>
+</footer>
+
+</body>
+</html>
